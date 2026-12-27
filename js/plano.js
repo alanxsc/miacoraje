@@ -1,4 +1,4 @@
-import { plagas, puntosPorPlaga } from "./opciones.js?v=8ba92d86";
+import { plagas, puntosPorPlaga } from "./opciones.js?v=9346300d";
 
 const PLAGA_EJEMPLO = "chulupi-aleman";
 
