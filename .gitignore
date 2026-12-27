@@ -1,0 +1,6 @@
+# Material de trabajo y notas internas: no se publican
+material/
+docs/
+.playwright-mcp/
+node_modules/
+.env*
