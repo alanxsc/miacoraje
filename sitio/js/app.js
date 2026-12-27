@@ -1,5 +1,5 @@
-import { estadoPlano, pintarPlano } from "./plano.js?v=8ba92d86";
-import { crearMensaje, crearMensajeServicio, crearUrl } from "./mensaje.js?v=8ba92d86";
+import { estadoPlano, pintarPlano } from "./plano.js?v=9346300d";
+import { crearMensaje, crearMensajeServicio, crearUrl } from "./mensaje.js?v=9346300d";
 
 const documento = document;
 documento.documentElement.classList.add("con-js");
@@ -78,25 +78,45 @@ if (selectPlagaPlano) {
   });
 }
 
-documento.querySelectorAll("[data-lugar]").forEach((enlace) => {
-  enlace.addEventListener("click", (evento) => {
-    if (evento.ctrlKey || evento.metaKey || evento.shiftKey || evento.button !== 0) {
-      return;
-    }
-    evento.preventDefault();
-    if (selectLugar) {
-      selectLugar.value = enlace.dataset.lugar || "";
-    }
-    actualizarEnlace();
-    history.replaceState(null, "", "#selector");
-    if (selector) {
-      selector.scrollIntoView();
-    }
-    if (selectPlaga) {
-      selectPlaga.focus({ preventScroll: true });
-    }
+function enlazarAccesos(atributo, clave, aplicar, enfocar) {
+  documento.querySelectorAll(`[${atributo}]`).forEach((enlace) => {
+    enlace.addEventListener("click", (evento) => {
+      if (evento.ctrlKey || evento.metaKey || evento.shiftKey || evento.button !== 0) {
+        return;
+      }
+      evento.preventDefault();
+      aplicar(enlace.dataset[clave] || "");
+      actualizarEnlace();
+      history.replaceState(null, "", "#selector");
+      if (selector) {
+        selector.scrollIntoView();
+      }
+      if (enfocar) {
+        enfocar.focus({ preventScroll: true });
+      }
+    });
   });
-});
+}
+
+enlazarAccesos(
+  "data-lugar",
+  "lugar",
+  (valor) => {
+    if (selectLugar) selectLugar.value = valor;
+  },
+  selectPlaga
+);
+
+enlazarAccesos(
+  "data-plaga",
+  "plaga",
+  (valor) => {
+    if (selectPlaga) selectPlaga.value = valor;
+    if (selectPlagaPlano) selectPlagaPlano.value = valor;
+    actualizarPlano(false);
+  },
+  selectLugar
+);
 
 if (selector) {
   selector.addEventListener("submit", (evento) => {

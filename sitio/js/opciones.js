@@ -45,7 +45,7 @@ export const puntosPorPlaga = {
   ],
   roedores: [
     { texto: "Depósito", x: 486, y: 116 },
-    { texto: "Puerta de servicio", x: 614, y: 352 },
+    { texto: "Puerta de servicio", x: 614, y: 336 },
     { texto: "Basura del patio", x: 492, y: 438 }
   ],
   hormigas: [
@@ -55,12 +55,12 @@ export const puntosPorPlaga = {
   ],
   mosquitos: [
     { texto: "Macetas del patio", x: 500, y: 348 },
-    { texto: "Agua acumulada", x: 548, y: 402 },
+    { texto: "Agua acumulada", x: 536, y: 402 },
     { texto: "Canaleta", x: 596, y: 452 }
   ],
   moscas: [
     { texto: "Basurero", x: 492, y: 438 },
-    { texto: "Puerta de servicio", x: 614, y: 352 },
+    { texto: "Puerta de servicio", x: 614, y: 336 },
     { texto: "Trampa de grasa", x: 362, y: 46 }
   ],
   aranas: [
@@ -71,6 +71,6 @@ export const puntosPorPlaga = {
   "no-se": [
     { texto: "Cocina", x: 208, y: 116 },
     { texto: "Depósito", x: 512, y: 116 },
-    { texto: "Baño", x: 544, y: 272 }
+    { texto: "Baño", x: 543, y: 285 }
   ]
 };
