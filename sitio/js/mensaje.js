@@ -1,4 +1,4 @@
-import { plagas, lugares, zonas } from "./opciones.js?v=9346300d";
+import { plagas, lugares, zonas } from "./opciones.js?v=f6cb4053";
 
 const porValue = (lista) => new Map(lista.map((opcion) => [opcion.value, opcion.label]));
 const plagasPorValue = porValue(plagas);
@@ -35,6 +35,7 @@ export function crearMensaje({ plaga = "", lugar = "", zona = "" } = {}) {
 export function crearMensajeServicio(servicio) {
   if (servicio === "desinfeccion") return "Hola, quisiera cotizar una desinfección.";
   if (servicio === "limpieza") return "Hola, quisiera cotizar una limpieza integral.";
+  if (servicio === "jardineria") return "Hola, quisiera cotizar un trabajo de jardinería.";
   return INSPECCION;
 }
 

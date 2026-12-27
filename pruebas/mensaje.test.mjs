@@ -77,6 +77,10 @@ test("servicio limpieza", () => {
   assert.equal(crearMensajeServicio("limpieza"), "Hola, quisiera cotizar una limpieza integral.");
 });
 
+test("servicio jardinería", () => {
+  assert.equal(crearMensajeServicio("jardineria"), "Hola, quisiera cotizar un trabajo de jardinería.");
+});
+
 test("servicio desconocido da el mensaje general", () => {
   assert.equal(crearMensajeServicio("otro"), INSPECCION);
   assert.equal(crearMensajeServicio(), INSPECCION);
