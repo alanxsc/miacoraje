@@ -19,7 +19,7 @@ const version = `?v=${huella.digest("hex").slice(0, 8)}`;
 for (const ruta of archivos.filter((nombre) => /\.(html|js)$/.test(nombre))) {
   const antes = readFileSync(ruta, "utf8");
   const despues = sinVersion(antes)
-    .replace(/((?:src|href|content)="(?:css|js|img)\/[^"?]+)"/g, `$1${version}"`)
+    .replace(/((?:src|href|content)="(?:https:\/\/[^"?]+\/)?(?:css|js|img)\/[^"?]+)"/g, `$1${version}"`)
     .replace(/(from "\.\/[\w-]+\.js)"/g, `$1${version}"`);
   if (despues !== antes) writeFileSync(ruta, despues);
 }

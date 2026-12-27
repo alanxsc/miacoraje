@@ -1,4 +1,4 @@
-import { plagas, lugares, zonas } from "./opciones.js?v=69e69e97";
+import { plagas, lugares, zonas } from "./opciones.js?v=8ba92d86";
 
 const porValue = (lista) => new Map(lista.map((opcion) => [opcion.value, opcion.label]));
 const plagasPorValue = porValue(plagas);

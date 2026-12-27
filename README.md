@@ -4,6 +4,8 @@ Sitio web de Miacoraje Servicios Generales, empresa de fumigación y control de 
 
 Es una sola página en HTML, CSS y JavaScript, sin dependencias ni compilación. El visitante elige plaga, lugar y zona, y se abre WhatsApp con el mensaje escrito.
 
+Web en línea: https://alanxsc.github.io/miacoraje/
+
 ## Ver la web en su computadora
 
 Hace falta un servidor local, porque la página usa módulos de JavaScript. Con Python instalado:
@@ -23,6 +25,8 @@ Después abra http://localhost:8123.
 
 - `npm test`: ejecuta las pruebas (requiere Node.js)
 - `npm run versionar`: actualiza la versión de los archivos; se usa después de cada cambio en `sitio/`
+
+- `git subtree push --prefix sitio origin gh-pages`: publica la carpeta `sitio/` en la web en línea; antes hay que guardar los cambios en un commit
 
 ## Créditos
 

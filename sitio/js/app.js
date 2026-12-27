@@ -1,5 +1,5 @@
-import { estadoPlano, pintarPlano } from "./plano.js?v=69e69e97";
-import { crearMensaje, crearMensajeServicio, crearUrl } from "./mensaje.js?v=69e69e97";
+import { estadoPlano, pintarPlano } from "./plano.js?v=8ba92d86";
+import { crearMensaje, crearMensajeServicio, crearUrl } from "./mensaje.js?v=8ba92d86";
 
 const documento = document;
 documento.documentElement.classList.add("con-js");
